@@ -1,0 +1,5 @@
+*
+!.gitignore
+!app.py
+!requirements.txt
+!대시보드_UIUX_기획서.md
