@@ -1,18 +1,12 @@
+# 기본: 전부 제외, 아래 항목만 자동 업로드 대상
 *
+!*/
 !.gitignore
 !app.py
 !requirements.txt
+!auto_sync.ps1
 !대시보드_UIUX_기획서.md
-!삼성닷컴Product_DB2026_12_05.xlsx
-!변경사항/
+!삼성닷컴Product_DB*.xlsx
 !변경사항/변경사항.xlsx
-!11번가/
-!11번가/수집/
-!11번가/수집/11번가_data_20261128.xlsx
-!11번가/수집/11번가_data_20261205.xlsx
-!SSG/
-!SSG/수집/
-!SSG/수집/SSG_data_20260828.csv
-!쿠팡/
-!쿠팡/수집/
-!쿠팡/수집/쿠팡_data_20260828.csv
+!*/수집/*_data_*.xlsx
+!*/수집/*_data_*.csv
